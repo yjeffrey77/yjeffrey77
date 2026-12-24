@@ -1,6 +1,6 @@
 # Hi, I'm Jeffrey Yo, Ph.D. 👋
 
-**I turn messy people and education data into answers non-technical people can use.**
+**Data scientist. I turn messy data about people, from schools and workplaces to surveys, into answers non-technical people can use.**
 
 I'm an Associate Project Scientist at the UCLA Center for Community Schooling, and previously an Associate Research Scientist at Curriculum Associates. I work on community schools, employee retention, program evaluation, and student outcomes in R and Python. Most of my work ends up in front of people who aren't data experts, like principals, district leaders, and HR teams, so I care as much about making results clear as getting them right. What I enjoy most is exploring data and turning what I find into decisions.
 
