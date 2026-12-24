@@ -34,6 +34,4 @@ Every project starts with a question someone would actually ask, answers it with
 | Communication | Quarto websites, Tableau, GitHub Pages, decision memos |
 | Practice | Git/GitHub, reproducible pipelines, unit tests, confidential data under DUAs and IRB |
 
- 
-### 📫 Find me
-[LinkedIn](https://www.linkedin.com/in/jeffrey-yo77) · yjeffrey@gmail.com
+
